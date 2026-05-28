@@ -1,6 +1,6 @@
 [gd_scene load_steps=9 format=3 uid="uid://eq33d2c1or61"]
 
-[ext_resource type="Script" path="res://effects/explosion.gd" id="1_qdopg"]
+[ext_resource type="Script" path="res://effects/Explosion.cs" id="1_qdopg"]
 [ext_resource type="SpriteFrames" uid="uid://reej05xcce11" path="res://effects/fire04/fire04.tres" id="2_n1j4n"]
 [ext_resource type="AudioStream" uid="uid://75pq10oaqlkv" path="res://effects/explodemini.wav" id="3_pmhvt"]
 [ext_resource type="Texture2D" uid="uid://dwsrguo3rrd4b" path="res://effects/smoke/smoke_01.png" id="4_luwtk"]

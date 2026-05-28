@@ -1,13 +1,12 @@
-<Project Sdk="Godot.NET.Sdk/4.0.0">
+<Project Sdk="Godot.NET.Sdk/4.2.2">
   <PropertyGroup>
     <TargetFramework>net6.0</TargetFramework>
     <EnableDynamicLoading>true</EnableDynamicLoading>
-    <RootNamespace>GodotRLAgents</RootNamespace>
+    <RootNamespace>VehicleSample</RootNamespace>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
   </PropertyGroup>
   <ItemGroup>
-    <PackageReference Include="Microsoft.ML.OnnxRuntime" Version="1.14.1" />
-    <PackageReference Include="Microsoft.ML.OnnxRuntime.DirectML" Version="1.14.1" />
-    <PackageReference Include="Microsoft.ML.OnnxRuntime.Gpu" Version="1.14.1" />
-    <PackageReference Include="System.Numerics.Tensors" Version="0.1.0" />
+    <Compile Remove="script_templates/**/*.cs" />
   </ItemGroup>
 </Project>

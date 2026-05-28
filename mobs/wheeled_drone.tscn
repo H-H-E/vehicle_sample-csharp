@@ -1,11 +1,11 @@
 [gd_scene load_steps=43 format=3 uid="uid://dl5qfabxltfdq"]
 
-[ext_resource type="Script" path="res://mobs/wheeled_drone.gd" id="1_ff5db"]
+[ext_resource type="Script" path="res://mobs/WheeledDrone.cs" id="1_ff5db"]
 [ext_resource type="Texture2D" uid="uid://bw1e8otkkr7bs" path="res://mobs/wheeled_drone_drone_wheel.png" id="1_fnrra"]
 [ext_resource type="Texture2D" uid="uid://dvit3bd1k3sq8" path="res://mobs/wheeled_drone_drone_turret.png" id="2_uvk54"]
 [ext_resource type="Texture2D" uid="uid://bbnnwo5b60np7" path="res://mobs/wheeled_drone_drone_body.png" id="3_i3p2x"]
 [ext_resource type="Texture2D" uid="uid://dirvbyh7sboui" path="res://effects/smoke/smoke_02.png" id="5_ny8g2"]
-[ext_resource type="Script" path="res://HealthController.gd" id="5_rmoi2"]
+[ext_resource type="Script" path="res://HealthController.cs" id="5_rmoi2"]
 [ext_resource type="Texture2D" uid="uid://h1ifkqgxei46" path="res://effects/smoke/smoke_04.png" id="6_3rj88"]
 [ext_resource type="PackedScene" uid="uid://ccmkpe3uj67jp" path="res://weapons/minigun.tscn" id="8_3wp0p"]
 [ext_resource type="PackedScene" uid="uid://npcurv1j2nww" path="res://areas/enemy_detection.tscn" id="8_ij15g"]

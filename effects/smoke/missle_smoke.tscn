@@ -1,7 +1,7 @@
 [gd_scene load_steps=5 format=3 uid="uid://ip7mkcx6846"]
 
 [ext_resource type="Texture2D" uid="uid://bmdyc2yusj412" path="res://effects/smoke/whitePuff00.png" id="1_gk1fo"]
-[ext_resource type="Script" path="res://effects/smoke/missle_smoke.gd" id="2_8sqby"]
+[ext_resource type="Script" path="res://effects/smoke/MissileSmoke.cs" id="2_8sqby"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_k4u3j"]
 transparency = 2

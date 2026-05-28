@@ -1,8 +1,9 @@
-[gd_scene load_steps=27 format=3 uid="uid://v3auj78853ok"]
+[gd_scene load_steps=28 format=3 uid="uid://v3auj78853ok"]
 
-[ext_resource type="Script" path="res://vehicles/lc80.gd" id="1_oxgl3"]
-[ext_resource type="Script" path="res://SpringArm3D.gd" id="2_xpcjy"]
+[ext_resource type="Script" path="res://vehicles/PlayerCar.cs" id="1_oxgl3"]
+[ext_resource type="Script" path="res://VehicleSpringArm.cs" id="2_xpcjy"]
 [ext_resource type="AudioStream" uid="uid://cf185t85fkuua" path="res://sound/enginesound_slow.mp3" id="3_3rhbd"]
+[ext_resource type="PackedScene" path="res://effects/pixel_art_overlay.tscn" id="4_pixel"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_obcvd"]
 size = Vector3(1.83737, 0.959752, 4.62157)
@@ -794,6 +795,8 @@ spring_length = 7.0
 script = ExtResource("2_xpcjy")
 
 [node name="Camera3D" type="Camera3D" parent="SpringArm3D"]
+
+[node name="PixelArtOverlay" parent="SpringArm3D/Camera3D" instance=ExtResource("4_pixel")]
 
 [node name="EngineSound" type="AudioStreamPlayer3D" parent="SpringArm3D"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -3.22599, 0)

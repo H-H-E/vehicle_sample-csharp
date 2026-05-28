@@ -1,6 +1,6 @@
 [gd_scene load_steps=2 format=3 uid="uid://cq31oa4tm56yy"]
 
-[ext_resource type="Script" path="res://weapons/HitScan.gd" id="1_jge58"]
+[ext_resource type="Script" path="res://weapons/HitScan.cs" id="1_jge58"]
 
 [node name="HitScan" type="Node3D"]
 script = ExtResource("1_jge58")

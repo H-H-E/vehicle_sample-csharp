@@ -1,42 +1,10 @@
 [gd_scene load_steps=5 format=3 uid="uid://bnmrhhgfgjala"]
 
+[ext_resource type="Script" path="res://tags/NameTag.cs" id="1_p3t2j"]
+[ext_resource type="Script" path="res://tags/NameTagViewport.cs" id="2_irhc0"]
+
 [sub_resource type="ViewportTexture" id="ViewportTexture_gknoo"]
 viewport_path = NodePath("SubViewport")
-
-[sub_resource type="GDScript" id="GDScript_jdih2"]
-script/source = "@tool
-extends Sprite3D
-
-@export var text:String = \"Rock\"
-@export var color:Color = Color(1,1,1,1)
-
-# Called when the node enters the scene tree for the first time.
-func _ready():	
-	pass # Replace with function body.
-
-
-# Called every frame. 'delta' is the elapsed time since the previous frame.
-func _process(delta):
-	$SubViewport/Label.text = text
-	$SubViewport/Label.label_settings.font_color = color
-	pass
-"
-
-[sub_resource type="GDScript" id="GDScript_178a0"]
-script/source = "@tool
-extends SubViewport
-
-
-# Called when the node enters the scene tree for the first time.
-func _ready():
-	pass # Replace with function body.
-
-
-# Called every frame. 'delta' is the elapsed time since the previous frame.
-func _process(delta):
-	size = $Label.get_rect().size	
-	pass
-"
 
 [sub_resource type="LabelSettings" id="LabelSettings_aqfyh"]
 font_size = 22
@@ -47,14 +15,14 @@ outline_color = Color(1, 0.0666667, 0.0666667, 1)
 [node name="name_tag" type="Sprite3D"]
 billboard = 1
 texture = SubResource("ViewportTexture_gknoo")
-script = SubResource("GDScript_jdih2")
+script = ExtResource("1_p3t2j")
 text = "Rock1"
 color = Color(0.988235, 0, 0.152941, 1)
 
 [node name="SubViewport" type="SubViewport" parent="."]
 transparent_bg = true
 size = Vector2i(71, 31)
-script = SubResource("GDScript_178a0")
+script = ExtResource("2_irhc0")
 
 [node name="Label" type="Label" parent="SubViewport"]
 offset_top = 6.0

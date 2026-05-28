@@ -1,6 +1,6 @@
 [gd_scene load_steps=9 format=3 uid="uid://celllplk7ici1"]
 
-[ext_resource type="Script" path="res://items/targets/ballon01.gd" id="1_brpw8"]
+[ext_resource type="Script" path="res://items/targets/BalloonTarget.cs" id="1_brpw8"]
 [ext_resource type="Material" uid="uid://bt5thd8vf71bi" path="res://items/targets/ballon01.tres" id="1_xeyqg"]
 
 [sub_resource type="CapsuleMesh" id="CapsuleMesh_41wb1"]

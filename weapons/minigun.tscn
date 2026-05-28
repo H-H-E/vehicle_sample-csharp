@@ -1,7 +1,7 @@
 [gd_scene load_steps=17 format=3 uid="uid://ccmkpe3uj67jp"]
 
 [ext_resource type="Texture2D" uid="uid://c1ph5xe5ebjn" path="res://weapons/minigun.png" id="1_7vl15"]
-[ext_resource type="Script" path="res://weapons/minigun.gd" id="1_d5pl5"]
+[ext_resource type="Script" path="res://weapons/Minigun.cs" id="1_d5pl5"]
 [ext_resource type="PackedScene" uid="uid://cq31oa4tm56yy" path="res://weapons/HitScan.tscn" id="2_pbjt5"]
 [ext_resource type="Texture2D" uid="uid://bojctwyiciro" path="res://effects/muzzleflash01.png" id="4_0qji8"]
 [ext_resource type="AudioStream" uid="uid://chwwx45vcmwdi" path="res://sound/shot01.ogg" id="5_o77qt"]

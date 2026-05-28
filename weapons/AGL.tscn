@@ -1,7 +1,7 @@
 [gd_scene load_steps=15 format=3 uid="uid://bocho36ljyivp"]
 
 [ext_resource type="Texture2D" uid="uid://dm4nfrewpcjpk" path="res://weapons/AGL_Image.png" id="1_g3eoo"]
-[ext_resource type="Script" path="res://weapons/AGL.gd" id="1_whu2r"]
+[ext_resource type="Script" path="res://weapons/Agl.cs" id="1_whu2r"]
 [ext_resource type="PackedScene" uid="uid://d0j1ebgrka2fo" path="res://weapons/Projectile.tscn" id="2_hoqq4"]
 [ext_resource type="AudioStream" uid="uid://c2rp8kqjux07y" path="res://weapons/sound/AGL.ogg" id="4_maanx"]
 [ext_resource type="AudioStream" uid="uid://u8spyl7usm26" path="res://weapons/sound/AGL_reload.ogg" id="5_v10cn"]

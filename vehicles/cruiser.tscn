@@ -1,11 +1,12 @@
-[gd_scene load_steps=39 format=3 uid="uid://kp734ul5q55b"]
+[gd_scene load_steps=40 format=3 uid="uid://kp734ul5q55b"]
 
-[ext_resource type="Script" path="res://vehicles/lc80.gd" id="1_d8eyv"]
-[ext_resource type="Script" path="res://SpringArm3D.gd" id="2_d8lk2"]
+[ext_resource type="Script" path="res://vehicles/PlayerCar.cs" id="1_d8eyv"]
+[ext_resource type="Script" path="res://VehicleSpringArm.cs" id="2_d8lk2"]
 [ext_resource type="AudioStream" uid="uid://cf185t85fkuua" path="res://sound/enginesound_slow.mp3" id="3_wmdd1"]
 [ext_resource type="PackedScene" uid="uid://bocho36ljyivp" path="res://weapons/AGL.tscn" id="5_b25gr"]
-[ext_resource type="Script" path="res://HealthController.gd" id="5_c41o7"]
+[ext_resource type="Script" path="res://HealthController.cs" id="5_c41o7"]
 [ext_resource type="Texture2D" uid="uid://bmdyc2yusj412" path="res://effects/smoke/whitePuff00.png" id="6_5t1i4"]
+[ext_resource type="PackedScene" path="res://effects/pixel_art_overlay.tscn" id="7_pixel"]
 
 [sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_7nn1t"]
 points = PackedVector3Array(0.885022, 0.431122, 1.69222, 0.67832, 0.999501, 1.46045, -0.885022, 0.431122, 1.69222, 0.885022, 0.431122, -1.46501, -0.678494, 0.999501, 1.46045, 0.67832, 0.999501, -0.820085, -0.885022, 0.431122, -1.46501, 0.383429, 0.431122, -1.52452, 0.293852, 0.999446, -0.879602, -0.678494, 0.999501, -0.820085, -0.294025, 0.999446, -0.879602, -0.383602, 0.431122, -1.52452)
@@ -870,6 +871,8 @@ spring_length = 7.0
 script = ExtResource("2_d8lk2")
 
 [node name="Camera3D" type="Camera3D" parent="SpringArm3D"]
+
+[node name="PixelArtOverlay" parent="SpringArm3D/Camera3D" instance=ExtResource("7_pixel")]
 
 [node name="EngineSound" type="AudioStreamPlayer3D" parent="SpringArm3D"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -3.22599, 0)

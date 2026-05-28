@@ -1,6 +1,6 @@
 [gd_scene load_steps=16 format=3 uid="uid://ocdqokpdj703"]
 
-[ext_resource type="Script" path="res://mobs/enemy_drone.gd" id="1_10lxd"]
+[ext_resource type="Script" path="res://mobs/EnemyDrone.cs" id="1_10lxd"]
 [ext_resource type="Texture2D" uid="uid://cjcfxqty52eqb" path="res://mobs/enemy_drone_enemy_drone.png" id="1_yfaum"]
 [ext_resource type="Texture2D" uid="uid://h1ifkqgxei46" path="res://effects/smoke/smoke_04.png" id="3_t6wq7"]
 

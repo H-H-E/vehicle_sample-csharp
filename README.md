@@ -16,3 +16,24 @@ This demo/sandbox is inspired by old PS1 "Twisted Metal" game, as well as some t
 * Physics
 
 Some art being used is downloaded from free art sites like opengameart.org or https://open3dmodel.com , some is created by me using Blender, Krita and StableDiffusion
+
+## C# Rewrite
+
+This fork ports the project-owned runtime gameplay scripts from GDScript to Godot C#:
+
+* Game state, HUD, menu, world events, player vehicle and camera behavior
+* AI car path following, drones, enemy detection, health and damage handling
+* Hitscan, projectile, grenade, missile, explosion, barrel and target logic
+* Runtime scene references and the `Events` autoload now point at C# scripts
+
+Third-party addons and their bundled examples are kept as vendored dependencies.
+
+## 3D Pixel Art Shader
+
+The project includes a 3D pixel-art post-process shader at `shaders/3d-pixel-art.gdshader`, adapted from:
+
+https://godotshaders.com/shader/3d-pixel-art/
+
+The reusable overlay scene is `effects/pixel_art_overlay.tscn`, and it is instanced under the player camera in `vehicles/cruiser.tscn` and `lc_80.tscn`.
+
+The shader source is GPL-3.0 as published on Godot Shaders; the rest of the project keeps its existing licensing unless noted otherwise.

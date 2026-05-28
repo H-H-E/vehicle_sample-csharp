@@ -1,6 +1,6 @@
 [gd_scene load_steps=9 format=3 uid="uid://ctjox7ag7w7to"]
 
-[ext_resource type="Script" path="res://weapons/x_missle.gd" id="1_0ba5c"]
+[ext_resource type="Script" path="res://weapons/XMissile.cs" id="1_0ba5c"]
 [ext_resource type="PackedScene" uid="uid://dsi4rbcddxkje" path="res://weapons/x_missle.glb" id="1_be6ad"]
 [ext_resource type="PackedScene" uid="uid://ip7mkcx6846" path="res://effects/smoke/missle_smoke.tscn" id="3_f5jap"]
 [ext_resource type="Texture2D" uid="uid://bmdyc2yusj412" path="res://effects/smoke/whitePuff00.png" id="4_k7hmk"]

@@ -1,6 +1,6 @@
 [gd_scene load_steps=6 format=3 uid="uid://b8efye4jd0w0g"]
 
-[ext_resource type="Script" path="res://weapons/Grenade.gd" id="1_52jr2"]
+[ext_resource type="Script" path="res://weapons/Grenade.cs" id="1_52jr2"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_3fwmy"]
 albedo_color = Color(0.113725, 0.113725, 0.113725, 1)

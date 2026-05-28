@@ -1,8 +1,8 @@
 [gd_scene load_steps=16 format=3 uid="uid://b30m6qymyl0wy"]
 
-[ext_resource type="Script" path="res://items/explosive_barrel.gd" id="1_fbsyj"]
+[ext_resource type="Script" path="res://items/ExplosiveBarrel.cs" id="1_fbsyj"]
 [ext_resource type="Texture2D" uid="uid://dsjsqwcodnxg1" path="res://items/barrel_closed_barrel.png" id="2_lbyr6"]
-[ext_resource type="Script" path="res://HealthController.gd" id="3_i532w"]
+[ext_resource type="Script" path="res://HealthController.cs" id="3_i532w"]
 [ext_resource type="Texture2D" uid="uid://b3ombk788df3n" path="res://items/barrel_explosive.png" id="3_jxrvs"]
 [ext_resource type="Texture2D" uid="uid://bmdyc2yusj412" path="res://effects/smoke/whitePuff00.png" id="5_w3xk1"]
 

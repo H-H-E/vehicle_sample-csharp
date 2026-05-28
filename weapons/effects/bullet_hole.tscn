@@ -1,6 +1,6 @@
 [gd_scene load_steps=6 format=3 uid="uid://cyeq462n8ycg6"]
 
-[ext_resource type="Script" path="res://weapons/effects/bullet_hole.gd" id="1_ef3c1"]
+[ext_resource type="Script" path="res://weapons/effects/BulletHole.cs" id="1_ef3c1"]
 [ext_resource type="Texture2D" uid="uid://bnwg01sg65elt" path="res://weapons/effects/bullet_hole.png" id="2_7bbmw"]
 
 [sub_resource type="Animation" id="Animation_r5kur"]

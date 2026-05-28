@@ -1,8 +1,8 @@
 [gd_scene load_steps=53 format=3 uid="uid://bkp5hp2psqg4n"]
 
 [ext_resource type="Texture2D" uid="uid://by3m466wxlkcm" path="res://road/industrial_sunset_puresky_2k.hdr" id="1_bksr2"]
-[ext_resource type="Script" path="res://game.gd" id="1_hdbne"]
-[ext_resource type="Script" path="res://world.gd" id="1_xvsrg"]
+[ext_resource type="Script" path="res://Game.cs" id="1_hdbne"]
+[ext_resource type="Script" path="res://World.cs" id="1_xvsrg"]
 [ext_resource type="Texture2D" uid="uid://0a0f2er48fth" path="res://road/Road-Texture.png" id="3_ddkfd"]
 [ext_resource type="Texture2D" uid="uid://caje1cn2ppp87" path="res://road/ernest-karchmit-ZcDjyPNLQ8w-unsplash.jpg" id="4_gnkfn"]
 [ext_resource type="PackedScene" uid="uid://bn1egxa8bk0mx" path="res://HUD.tscn" id="4_rqv1y"]

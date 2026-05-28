@@ -1,6 +1,6 @@
 [gd_scene load_steps=3 format=3 uid="uid://s04cx7dgsgkx"]
 
-[ext_resource type="Script" path="res://effects/blast.gd" id="1_mvhpo"]
+[ext_resource type="Script" path="res://effects/Blast.cs" id="1_mvhpo"]
 [ext_resource type="Texture2D" uid="uid://ccs8la51mtidm" path="res://effects/blast1.png" id="2_2xrq2"]
 
 [node name="blast" type="Node3D"]

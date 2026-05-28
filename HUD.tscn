@@ -1,6 +1,6 @@
 [gd_scene load_steps=4 format=3 uid="uid://bn1egxa8bk0mx"]
 
-[ext_resource type="Script" path="res://HUD.gd" id="1_tidst"]
+[ext_resource type="Script" path="res://HUD.cs" id="1_tidst"]
 [ext_resource type="Texture2D" uid="uid://cc3gutq2qcc4" path="res://hud_img/crosshair046.png" id="2_k6tgo"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_38kwl"]

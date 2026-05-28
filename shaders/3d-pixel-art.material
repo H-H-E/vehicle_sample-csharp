@@ -1,0 +1,9 @@
+[gd_resource type="ShaderMaterial" load_steps=2 format=3]
+
+[ext_resource type="Shader" path="res://shaders/3d-pixel-art.gdshader" id="1_o8w4k"]
+
+[resource]
+render_priority = 127
+shader = ExtResource("1_o8w4k")
+shader_parameter/pixelation_level = 2
+shader_parameter/crush = 1.75
