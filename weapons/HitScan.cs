@@ -30,7 +30,7 @@ public partial class HitScan : Node3D
         }
 
         var angle = _rng.RandfRange(0f, Mathf.Pi);
-        var spread = (float)_rng.Randfn(0.0, deviation);
+        var spread = _rng.Randfn(0f, deviation);
         var bulletDirection = -_bulletRay.GlobalTransform.Basis.Z;
         var spreadVector = new Vector3(spread, 0f, 0f).Rotated(bulletDirection, angle);
         bulletDirection = (bulletDirection + spreadVector).Normalized();

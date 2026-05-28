@@ -3,14 +3,14 @@ using Godot;
 public partial class ExplosiveBarrel : RigidBody3D
 {
     private HealthController? _controller;
-    private Timer? _boomTimer;
+    private Godot.Timer? _boomTimer;
     private GpuParticles3D? _fireParticles;
     private int _initialHealth;
 
     public override void _Ready()
     {
         _controller = GetNodeOrNull<HealthController>("HealthController");
-        _boomTimer = GetNodeOrNull<Timer>("BoomTimer");
+        _boomTimer = GetNodeOrNull<Godot.Timer>("BoomTimer");
         _fireParticles = GetNodeOrNull<GpuParticles3D>("FireParticles");
         _initialHealth = _controller?.GetHealth() ?? 0;
     }

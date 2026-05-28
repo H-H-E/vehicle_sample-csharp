@@ -10,7 +10,7 @@ public partial class Explosion : Node3D
     }
 
     private const float GoldenAngle = Mathf.Pi * (3f - 2.2360679f);
-    private const ExplosionMode Mode = ExplosionMode.Sphere;
+    private static readonly ExplosionMode Mode = ExplosionMode.Sphere;
 
     [Export] public float physical_strength = 1500f;
     [Export] public int damage = 150;

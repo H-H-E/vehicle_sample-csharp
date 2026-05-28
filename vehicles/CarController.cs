@@ -139,7 +139,7 @@ public partial class CarController : RefCounted
             {
                 if (point != null)
                 {
-                    DebugDraw3D.DrawSphere(point.Value, 0.4f, Colors.DarkGreen);
+                    DebugDrawCompat.DrawSphere(point.Value, 0.4f, Colors.DarkGreen);
                 }
             }
         }
@@ -166,7 +166,7 @@ public partial class CarController : RefCounted
 
         if (debug_draw)
         {
-            DebugDraw3D.DrawSphere(targetPoint, 0.5f, Colors.Red);
+            DebugDrawCompat.DrawSphere(targetPoint, 0.5f, Colors.Red);
         }
 
         var pathDirection = _car.ToLocal(targetPoint).Normalized();
@@ -229,7 +229,7 @@ public partial class CarController : RefCounted
 
                 if (debug_draw)
                 {
-                    DebugDraw3D.DrawLineHit(origin, target, hitPosition, true, 0.5f, Colors.Green, Colors.Red);
+                    DebugDrawCompat.DrawLineHit(origin, target, hitPosition, true, 0.5f, Colors.Green, Colors.Red);
                 }
             }
             else
@@ -237,7 +237,7 @@ public partial class CarController : RefCounted
                 _danger[i] = 0f;
                 if (debug_draw)
                 {
-                    DebugDraw3D.DrawLine(origin, target, Colors.Green);
+                    DebugDrawCompat.DrawLine(origin, target, Colors.Green);
                 }
             }
         }

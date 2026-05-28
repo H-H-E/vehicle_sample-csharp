@@ -17,7 +17,11 @@ config/icon="res://icon.svg"
 
 [autoload]
 
-Events="*res://Events.cs"
+Events="*res://events.tscn"
+
+[dotnet]
+
+project/assembly_name="VehicleSample"
 
 [editor_plugins]
 

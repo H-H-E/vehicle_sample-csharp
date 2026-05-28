@@ -16,8 +16,8 @@ public partial class Agl : Node3D
 
     private Node3D? _turret;
     private Node3D? _gun;
-    private Timer? _rofTimer;
-    private Timer? _reloadTimer;
+    private Godot.Timer? _rofTimer;
+    private Godot.Timer? _reloadTimer;
     private AudioStreamPlayer3D? _sound;
     private AudioStreamPlayer3D? _reloadSound;
     private ProjectileEmitter? _projectileEmitter;
@@ -30,8 +30,8 @@ public partial class Agl : Node3D
     {
         _turret = GetNodeOrNull<Node3D>("turret_body");
         _gun = GetNodeOrNull<Node3D>("turret_body/barrel_body");
-        _rofTimer = GetNodeOrNull<Timer>("ROF_Timer");
-        _reloadTimer = GetNodeOrNull<Timer>("Reload_Timer");
+        _rofTimer = GetNodeOrNull<Godot.Timer>("ROF_Timer");
+        _reloadTimer = GetNodeOrNull<Godot.Timer>("Reload_Timer");
         _sound = GetNodeOrNull<AudioStreamPlayer3D>("ShootSoundPlayer");
         _reloadSound = GetNodeOrNull<AudioStreamPlayer3D>("ReloadSoundPlayer");
         _projectileEmitter = GetNodeOrNull<ProjectileEmitter>("turret_body/barrel_body/Projectile");

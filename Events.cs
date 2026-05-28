@@ -40,7 +40,7 @@ public partial class Events : Node
         Instance.EmitSignal(SignalName.SetGameState, (int)state);
 
     public static void EmitExplosion(Vector3 position, Node3D? target) =>
-        Instance.EmitSignal(SignalName.Explosion, position, target);
+        Instance.EmitSignal(SignalName.Explosion, position, target!);
 
     public static void EmitDroneDestroyed() =>
         Instance.EmitSignal(SignalName.DroneDestroyed);

@@ -15,8 +15,8 @@ public partial class Machinegun : Node3D
 
     private Node3D? _turret;
     private Node3D? _gun;
-    private Timer? _rofTimer;
-    private Timer? _flashTimer;
+    private Godot.Timer? _rofTimer;
+    private Godot.Timer? _flashTimer;
     private Node3D? _flash;
     private AudioStreamPlayer3D? _sound;
     private HitScan? _hitScan;
@@ -32,8 +32,8 @@ public partial class Machinegun : Node3D
 
         _turret = GetNodeOrNull<Node3D>("turret");
         _gun = GetNodeOrNull<Node3D>("turret/gun");
-        _rofTimer = GetNodeOrNull<Timer>("ROF_Timer");
-        _flashTimer = GetNodeOrNull<Timer>("Flash_Timer");
+        _rofTimer = GetNodeOrNull<Godot.Timer>("ROF_Timer");
+        _flashTimer = GetNodeOrNull<Godot.Timer>("Flash_Timer");
         _flash = GetNodeOrNull<Node3D>("turret/gun/flash");
         _sound = GetNodeOrNull<AudioStreamPlayer3D>("ShootSoundPlayer");
         _hitScan = GetNodeOrNull<HitScan>("turret/gun/HitScan");

@@ -18,13 +18,13 @@ public partial class MeshScaleApplier : MeshInstance3D
 
     private void ApplyScaleToMesh()
     {
-        if (Mesh == null)
+        if (Mesh is not ArrayMesh arrayMesh)
         {
             return;
         }
 
         var meshData = new MeshDataTool();
-        if (meshData.CreateFromSurface(Mesh, 0) != Error.Ok)
+        if (meshData.CreateFromSurface(arrayMesh, 0) != Error.Ok)
         {
             return;
         }

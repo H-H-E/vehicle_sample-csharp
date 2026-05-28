@@ -37,13 +37,12 @@ public partial class XMissile : RigidBody3D
             return;
         }
 
-        for (var i = 0; i < state.GetContactCount(); i++)
+        if (state.GetContactCount() > 0)
         {
-            var contactPosition = state.GetContactColliderPosition(i);
-            var target = state.GetContactColliderObject(i) as Node3D;
-            Destroy();
+            var contactPosition = state.GetContactColliderPosition(0);
+            var target = state.GetContactColliderObject(0) as Node3D;
             Events.EmitExplosion(contactPosition, target);
-            break;
+            Destroy();
         }
     }
 
@@ -89,8 +88,8 @@ public partial class XMissile : RigidBody3D
 
         if (debug_draw && toTarget.LengthSquared() > 0.001f)
         {
-            DebugDraw3D.DrawSphere(from, 0.3f, Colors.Green);
-            DebugDraw3D.DrawArrowLine(from, from + toTarget.Normalized() * _distanceFromLauncher * TargetPointCoef, arrowColor, 0.4f, true);
+            DebugDrawCompat.DrawSphere(from, 0.3f, Colors.Green);
+            DebugDrawCompat.DrawArrowLine(from, from + toTarget.Normalized() * _distanceFromLauncher * TargetPointCoef, arrowColor, 0.4f, true);
         }
     }
 
@@ -99,7 +98,7 @@ public partial class XMissile : RigidBody3D
         var particles = GetNodeOrNull<GpuParticles3D>("SmokeParticles");
         if (particles != null && particles.GetParent() == this)
         {
-            particles.SetAsTopLevel(true);
+            particles.TopLevel = true;
             RemoveChild(particles);
             GetParent()?.AddChild(particles);
             particles.Emitting = false;

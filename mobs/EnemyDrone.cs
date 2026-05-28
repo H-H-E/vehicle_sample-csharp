@@ -101,13 +101,12 @@ public partial class EnemyDrone : RigidBody3D
             return;
         }
 
-        for (var i = 0; i < state.GetContactCount(); i++)
+        if (state.GetContactCount() > 0)
         {
-            var contactPosition = state.GetContactColliderPosition(i);
-            var target = state.GetContactColliderObject(i) as Node3D;
-            Destroy();
+            var contactPosition = state.GetContactColliderPosition(0);
+            var target = state.GetContactColliderObject(0) as Node3D;
             Events.EmitExplosion(contactPosition, target);
-            break;
+            Destroy();
         }
     }
 

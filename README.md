@@ -28,6 +28,12 @@ This fork ports the project-owned runtime gameplay scripts from GDScript to Godo
 
 Third-party addons and their bundled examples are kept as vendored dependencies.
 
+Build the C# assembly with:
+
+```sh
+dotnet build VehicleSample.csproj
+```
+
 ## 3D Pixel Art Shader
 
 The project includes a 3D pixel-art post-process shader at `shaders/3d-pixel-art.gdshader`, adapted from:

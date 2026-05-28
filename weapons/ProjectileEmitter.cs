@@ -40,7 +40,7 @@ public partial class ProjectileEmitter : Node3D
         projectile.BodyEntered += body => OnProjectileBodyEntered(body, projectile);
 
         var direction = (point - GlobalPosition).Normalized();
-        projectile.SetAsTopLevel(true);
+        projectile.TopLevel = true;
         projectile.LinearVelocity = direction * Mathf.Max(speed, projectile_velocity);
     }
 

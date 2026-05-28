@@ -2,11 +2,11 @@ using Godot;
 
 public partial class MissileSmoke : CpuParticles3D
 {
-    private Timer? _timer;
+    private Godot.Timer? _timer;
 
     public override void _Ready()
     {
-        _timer = GetNodeOrNull<Timer>("Timer");
+        _timer = GetNodeOrNull<Godot.Timer>("Timer");
     }
 
     public void StopEmitting()

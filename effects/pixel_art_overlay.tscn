@@ -1,6 +1,6 @@
 [gd_scene load_steps=3 format=3]
 
-[ext_resource type="Material" path="res://shaders/3d-pixel-art.material" id="1_law8j"]
+[ext_resource type="Material" path="res://shaders/3d-pixel-art.tres" id="1_law8j"]
 
 [sub_resource type="QuadMesh" id="QuadMesh_f85jp"]
 material = ExtResource("1_law8j")

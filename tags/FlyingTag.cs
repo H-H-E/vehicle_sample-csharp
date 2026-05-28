@@ -6,7 +6,7 @@ public partial class FlyingTag : Label3D
 
     public override void _Ready()
     {
-        var timer = GetNodeOrNull<Timer>("Timer");
+        var timer = GetNodeOrNull<Godot.Timer>("Timer");
         if (timer != null)
         {
             timer.WaitTime = lifetime;
